@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP PIC18F46Q24-I_PT
+D 8-bit Microcontrollers - MCU 64KB Flash, 4KB RAM, 512bytes EEPROM, MVIO, 10b ADC2, 8b DAC, ACP, Comp, PWM,
+K
+F https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/DataSheets/PIC18F26-45-46-55-56Q24-Microcontroller-Data-Sheet-XLP-DS40002503.pdf
+$ENDCMP
+#
+#End Doc Library

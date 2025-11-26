@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "PIC18F46Q24-I_PT")(type "KiCad")(uri "${KIPRJMOD}/library/PIC18F46Q24-I_PT/PIC18F46Q24-I_PT.kicad_sym")(options "")(descr ""))
+  (lib (name "PTS810SJK250SMTR_LFS")(type "KiCad")(uri "${KIPRJMOD}/library/PTS810SJK250SMTR_LFS/PTS810SJK250SMTR_LFS.kicad_sym")(options "")(descr ""))
+)
